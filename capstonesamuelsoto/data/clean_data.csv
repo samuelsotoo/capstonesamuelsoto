@@ -339,7 +339,6 @@ order_id,purchase_date,event_type,seat_section,sales_channel,fan_type,ticket_pri
 70345,2025-01-27,Hockey,Lower Bowl,Box Office,Group,82.46,23,39.0,1896.58,1,1,False
 70346,2025-01-27,Hockey,Club,Mobile App,Season Member,126.78,2,4.0,253.56,1,1,False
 70347,2025-01-27,Comedy,Lower Bowl,Website,Single Game,69.01,8,12.0,552.08,1,1,False
-70348,2025-01-27,Basketball,Lower Bowl,Mobile App,Single Game,122.43,0,0.0,0.0,1,1,True
 70349,2025-01-27,Family Show,Upper Bowl,Reseller,Single Game,36.54,3,13.0,109.62,1,1,False
 70350,2025-01-27,Hockey,Upper Bowl,Reseller,Season Member,49.73,8,60.0,397.84,1,1,False
 70351,2025-01-27,Hockey,Upper Bowl,Box Office,Season Member,34.79,3,15.0,104.37,1,1,False
@@ -622,7 +621,6 @@ order_id,purchase_date,event_type,seat_section,sales_channel,fan_type,ticket_pri
 70636,2025-02-16,Comedy,Lower Bowl,Website,Single Game,72.25,2,13.0,144.5,2,1,False
 70637,2025-02-16,Basketball,Lower Bowl,Website,Group,80.04,12,15.0,960.48,2,1,False
 70638,2025-02-16,Basketball,Upper Bowl,Unknown,Single Game,66.9,2,2.0,133.8,2,1,True
-70639,2025-02-16,Comedy,Upper Bowl,Website,Single Game,39.34,0,28.0,0.0,2,1,False
 70640,2025-02-16,Hockey,Upper Bowl,Mobile App,Single Game,56.26,5,1.0,281.3,2,1,True
 70641,2025-02-16,Family Show,Lower Bowl,Mobile App,Single Game,42.43,6,9.0,254.57999999999998,2,1,False
 70642,2025-02-16,Hockey,Upper Bowl,Website,Single Game,40.73,8,31.0,325.84,2,1,False
@@ -1344,7 +1342,6 @@ order_id,purchase_date,event_type,seat_section,sales_channel,fan_type,ticket_pri
 71366,2025-04-10,Family Show,Club,Mobile App,Single Game,100.59,1,0.0,100.59,4,2,True
 71367,2025-04-10,Basketball,Lower Bowl,Mobile App,Season Member,84.77,2,26.0,169.54,4,2,False
 71368,2025-04-10,Concert,Floor,Website,Single Game,210.95,1,2.0,210.95,4,2,True
-71369,2025-04-10,Concert,Lower Bowl,Mobile App,Group,108.1,0,1.0,0.0,4,2,True
 71370,2025-04-10,Family Show,Upper Bowl,Unknown,Single Game,32.55,2,15.0,65.1,4,2,False
 71371,2025-04-10,Family Show,Upper Bowl,Mobile App,Single Game,30.97,1,10.0,30.97,4,2,False
 71372,2025-04-10,Comedy,Floor,Website,Single Game,76.6,5,26.0,383.0,4,2,False
@@ -1675,7 +1672,6 @@ order_id,purchase_date,event_type,seat_section,sales_channel,fan_type,ticket_pri
 71703,2025-05-02,Concert,Upper Bowl,Mobile App,Single Game,67.63,4,4.0,270.52,5,2,False
 71704,2025-05-02,Concert,Upper Bowl,Mobile App,Single Game,64.35,4,6.0,257.4,5,2,False
 71705,2025-05-02,Concert,Lower Bowl,Website,Group,92.82,26,16.0,2413.3199999999997,5,2,False
-71706,2025-05-02,Concert,Lower Bowl,Mobile App,Single Game,118.53,0,8.0,0.0,5,2,False
 71707,2025-05-02,Comedy,Lower Bowl,Box Office,Single Game,65.33,5,11.0,326.65,5,2,False
 71708,2025-05-02,Concert,Lower Bowl,Website,Group,95.62,30,8.0,2868.6000000000004,5,2,False
 71709,2025-05-02,Comedy,Club,Reseller,Single Game,203.69,2,1.0,407.38,5,2,True
@@ -1969,7 +1965,6 @@ order_id,purchase_date,event_type,seat_section,sales_channel,fan_type,ticket_pri
 72002,2025-05-23,Family Show,Upper Bowl,Reseller,Single Game,41.57,4,8.0,166.28,5,2,False
 72003,2025-05-23,Comedy,Upper Bowl,Mobile App,Single Game,53.13,1,0.0,53.13,5,2,True
 72004,2025-05-24,Comedy,Upper Bowl,Website,Single Game,53.88,2,1.0,107.76,5,2,True
-72005,2025-05-24,Family Show,Lower Bowl,Website,Group,34.08,0,19.0,0.0,5,2,False
 72007,2025-05-24,Comedy,Upper Bowl,Box Office,Group,34.27,26,11.0,891.0200000000001,5,2,False
 72008,2025-05-24,Concert,Lower Bowl,Unknown,Single Game,107.3,1,51.0,107.3,5,2,False
 72009,2025-05-24,Comedy,Lower Bowl,Box Office,Single Game,69.36,1,18.0,69.36,5,2,False
@@ -2022,7 +2017,6 @@ order_id,purchase_date,event_type,seat_section,sales_channel,fan_type,ticket_pri
 72057,2025-05-27,Concert,Lower Bowl,Website,Single Game,122.32,1,3.0,122.32,5,2,True
 72058,2025-05-27,Concert,Lower Bowl,Box Office,Single Game,119.57,2,11.0,239.14,5,2,False
 72059,2025-05-27,Comedy,Upper Bowl,Website,Single Game,38.85,2,39.0,77.7,5,2,False
-72060,2025-05-27,Comedy,Upper Bowl,Reseller,Single Game,51.8,0,60.0,0.0,5,2,False
 72061,2025-05-27,Comedy,Upper Bowl,Mobile App,Single Game,37.9,8,11.0,303.2,5,2,False
 72062,2025-05-27,Family Show,Upper Bowl,Website,Single Game,33.82,4,2.0,135.28,5,2,True
 72063,2025-05-27,Comedy,Floor,Unknown,Single Game,91.98,1,29.0,91.98,5,2,False
@@ -2788,7 +2782,6 @@ order_id,purchase_date,event_type,seat_section,sales_channel,fan_type,ticket_pri
 72839,2025-07-25,Comedy,Lower Bowl,Mobile App,Single Game,73.62,1,6.0,73.62,7,3,False
 72840,2025-07-25,Comedy,Floor,Reseller,Single Game,116.98,2,13.0,233.96,7,3,False
 72841,2025-07-25,Family Show,Upper Bowl,Box Office,Single Game,32.08,6,4.0,192.48,7,3,False
-72842,2025-07-25,Comedy,Upper Bowl,Mobile App,Single Game,41.61,0,6.0,0.0,7,3,False
 72843,2025-07-25,Concert,Upper Bowl,Mobile App,Single Game,62.49,2,10.0,124.98,7,3,False
 72844,2025-07-25,Concert,Upper Bowl,Website,Single Game,70.66,2,38.0,141.32,7,3,False
 72845,2025-07-25,Concert,Lower Bowl,Box Office,Group,100.13,12,9.0,1201.56,7,3,False
@@ -2833,7 +2826,6 @@ order_id,purchase_date,event_type,seat_section,sales_channel,fan_type,ticket_pri
 72884,2025-07-28,Comedy,Lower Bowl,Mobile App,Single Game,88.64,2,2.0,177.28,7,3,True
 72885,2025-07-28,Family Show,Lower Bowl,Unknown,Single Game,42.47,6,40.0,254.82,7,3,False
 72886,2025-07-28,Concert,Floor,Mobile App,Single Game,226.35,1,2.0,226.35,7,3,True
-72887,2025-07-28,Concert,Lower Bowl,Website,Single Game,113.39,0,46.0,0.0,7,3,False
 72888,2025-07-28,Concert,Lower Bowl,Website,Single Game,109.1,5,27.0,545.5,7,3,False
 72889,2025-07-29,Concert,Upper Bowl,Mobile App,Single Game,65.02,1,33.0,65.02,7,3,False
 72890,2025-07-29,Family Show,Upper Bowl,Website,Single Game,27.4,3,7.0,82.19999999999999,7,3,False
@@ -3139,7 +3131,6 @@ order_id,purchase_date,event_type,seat_section,sales_channel,fan_type,ticket_pri
 73275,2025-08-25,Comedy,Lower Bowl,Reseller,Single Game,125.1,4,2.0,500.4,8,3,True
 73276,2025-08-25,Concert,Upper Bowl,Website,Single Game,65.68,6,13.0,394.08000000000004,8,3,False
 73277,2025-08-25,Comedy,Lower Bowl,Website,Single Game,83.5,1,2.0,83.5,8,3,True
-73279,2025-08-25,Comedy,Upper Bowl,Mobile App,Single Game,38.03,0,3.0,0.0,8,3,True
 73282,2025-08-26,Concert,Upper Bowl,Reseller,Single Game,89.82,1,35.0,89.82,8,3,False
 73284,2025-08-26,Concert,Club,Mobile App,Single Game,205.3,5,4.0,1026.5,8,3,False
 73285,2025-08-26,Concert,Lower Bowl,Website,Single Game,116.08,1,12.0,116.08,8,3,False
@@ -3757,7 +3748,6 @@ order_id,purchase_date,event_type,seat_section,sales_channel,fan_type,ticket_pri
 73912,2025-10-10,Hockey,Upper Bowl,Mobile App,Single Game,58.03,1,1.0,58.03,10,4,True
 73913,2025-10-10,Concert,Upper Bowl,Mobile App,Group,49.93,11,13.0,549.23,10,4,False
 73914,2025-10-10,Hockey,Lower Bowl,Website,Group,83.57,10,11.0,835.6999999999999,10,4,False
-73915,2025-10-10,Comedy,Upper Bowl,Website,Single Game,41.58,0,37.0,0.0,10,4,False
 73916,2025-10-10,Hockey,Upper Bowl,Mobile App,Group,42.17,22,1.0,927.74,10,4,True
 73917,2025-10-11,Basketball,Upper Bowl,Mobile App,Single Game,53.92,4,13.0,215.68,10,4,False
 73918,2025-10-11,Hockey,Suite,Box Office,Single Game,445.67,1,2.0,445.67,10,4,True
@@ -3955,7 +3945,6 @@ order_id,purchase_date,event_type,seat_section,sales_channel,fan_type,ticket_pri
 74115,2025-10-26,Hockey,Upper Bowl,Mobile App,Single Game,43.49,3,5.0,130.47,10,4,False
 74116,2025-10-26,Hockey,Lower Bowl,Mobile App,Single Game,98.31,2,4.0,196.62,10,4,False
 74117,2025-10-26,Concert,Lower Bowl,Mobile App,Single Game,108.46,2,4.0,216.92,10,4,False
-74118,2025-10-26,Hockey,Lower Bowl,Mobile App,Single Game,91.97,0,5.0,0.0,10,4,False
 74119,2025-10-26,Comedy,Upper Bowl,Reseller,Single Game,50.76,1,7.0,50.76,10,4,False
 74120,2025-10-26,Hockey,Upper Bowl,Mobile App,Single Game,42.23,2,5.0,84.46,10,4,False
 74121,2025-10-26,Hockey,Upper Bowl,Mobile App,Single Game,44.9,1,22.0,44.9,10,4,False
@@ -4088,7 +4077,6 @@ order_id,purchase_date,event_type,seat_section,sales_channel,fan_type,ticket_pri
 74252,2025-11-04,Family Show,Lower Bowl,Box Office,Single Game,41.48,3,19.0,124.44,11,4,False
 74253,2025-11-04,Hockey,Upper Bowl,Website,Season Member,39.74,2,8.0,79.48,11,4,False
 74254,2025-11-04,Hockey,Lower Bowl,Mobile App,Single Game,103.34,1,4.0,103.34,11,4,False
-74255,2025-11-04,Hockey,Lower Bowl,Reseller,Group,102.33,0,12.0,0.0,11,4,False
 74256,2025-11-05,Concert,Floor,Website,Single Game,184.31,1,15.0,184.31,11,4,False
 74257,2025-11-05,Family Show,Lower Bowl,Mobile App,Group,44.89,25,0.0,1122.25,11,4,True
 74258,2025-11-05,Basketball,Upper Bowl,Website,Group,36.85,31,29.0,1142.3500000000001,11,4,False
@@ -4312,7 +4300,6 @@ order_id,purchase_date,event_type,seat_section,sales_channel,fan_type,ticket_pri
 74480,2025-11-22,Basketball,Lower Bowl,Website,Single Game,95.44,1,7.0,95.44,11,4,False
 74481,2025-11-22,Family Show,Floor,Mobile App,Single Game,63.24,2,13.0,126.48,11,4,False
 74482,2025-11-23,Concert,Lower Bowl,Website,Single Game,113.6,4,9.0,454.4,11,4,False
-74483,2025-11-23,Basketball,Upper Bowl,Reseller,Single Game,84.53,0,1.0,0.0,11,4,True
 74484,2025-11-23,Hockey,Suite,Website,Single Game,391.76,1,12.0,391.76,11,4,False
 74485,2025-11-23,Hockey,Upper Bowl,Website,Single Game,42.84,1,24.0,42.84,11,4,False
 74486,2025-11-23,Comedy,Upper Bowl,Website,Single Game,50.32,1,1.0,50.32,11,4,True
@@ -4332,7 +4319,6 @@ order_id,purchase_date,event_type,seat_section,sales_channel,fan_type,ticket_pri
 74500,2025-11-24,Hockey,Lower Bowl,Mobile App,Group,71.64,37,3.0,2650.68,11,4,True
 74501,2025-11-24,Comedy,Upper Bowl,Mobile App,Single Game,51.31,2,0.0,102.62,11,4,True
 74502,2025-11-24,Family Show,Upper Bowl,Mobile App,Group,32.49,16,1.0,519.84,11,4,True
-74503,2025-11-24,Comedy,Lower Bowl,Mobile App,Single Game,64.38,0,3.0,0.0,11,4,True
 74504,2025-11-24,Comedy,Lower Bowl,Reseller,Single Game,94.28,6,6.0,565.6800000000001,11,4,False
 74505,2025-11-25,Comedy,Club,Mobile App,Single Game,106.86,1,25.0,106.86,11,4,False
 74506,2025-11-25,Basketball,Upper Bowl,Mobile App,Single Game,48.08,2,3.0,96.16,11,4,True
@@ -4347,7 +4333,6 @@ order_id,purchase_date,event_type,seat_section,sales_channel,fan_type,ticket_pri
 74515,2025-11-25,Comedy,Floor,Box Office,Single Game,90.36,1,8.0,90.36,11,4,False
 74516,2025-11-25,Comedy,Lower Bowl,Mobile App,Single Game,63.3,3,5.0,189.89999999999998,11,4,False
 74517,2025-11-25,Hockey,Club,Website,Single Game,210.55,3,0.0,631.6500000000001,11,4,True
-74518,2025-11-25,Concert,Club,Website,Single Game,183.99,0,89.0,0.0,11,4,False
 74519,2025-11-26,Hockey,Lower Bowl,Website,Single Game,101.28,4,44.0,405.12,11,4,False
 74520,2025-11-26,Family Show,Floor,Mobile App,Single Game,54.62,1,10.0,54.62,11,4,False
 74521,2025-11-26,Concert,Lower Bowl,Reseller,Single Game,150.13,1,52.0,150.13,11,4,False
@@ -4583,7 +4568,6 @@ order_id,purchase_date,event_type,seat_section,sales_channel,fan_type,ticket_pri
 74753,2025-12-14,Comedy,Upper Bowl,Mobile App,Single Game,37.72,2,15.0,75.44,12,4,False
 74754,2025-12-14,Basketball,Upper Bowl,Box Office,Season Member,40.62,2,7.0,81.24,12,4,False
 74755,2025-12-14,Hockey,Upper Bowl,Box Office,Single Game,45.21,1,23.0,45.21,12,4,False
-74756,2025-12-14,Hockey,Lower Bowl,Website,Season Member,86.25,0,9.0,0.0,12,4,False
 74757,2025-12-14,Basketball,Lower Bowl,Box Office,Single Game,102.3,1,39.0,102.3,12,4,False
 74758,2025-12-14,Family Show,Club,Website,Group,59.6,40,33.0,2384.0,12,4,False
 74759,2025-12-15,Basketball,Lower Bowl,Website,Season Member,84.22,5,31.0,421.1,12,4,False
@@ -4661,7 +4645,6 @@ order_id,purchase_date,event_type,seat_section,sales_channel,fan_type,ticket_pri
 74834,2025-12-22,Hockey,Upper Bowl,Website,Single Game,36.95,3,49.0,110.85000000000001,12,4,False
 74835,2025-12-22,Concert,Club,Box Office,Single Game,209.49,1,4.0,209.49,12,4,False
 74836,2025-12-22,Hockey,Lower Bowl,Website,Single Game,88.42,5,25.0,442.1,12,4,False
-74837,2025-12-22,Basketball,Club,Box Office,Season Member,195.56,0,1.0,0.0,12,4,True
 74838,2025-12-22,Hockey,Club,Box Office,Single Game,162.98,1,37.0,162.98,12,4,False
 74839,2025-12-22,Comedy,Floor,Website,Group,62.8,23,14.0,1444.3999999999999,12,4,False
 74840,2025-12-22,Family Show,Lower Bowl,Website,Group,38.81,24,6.0,931.44,12,4,False

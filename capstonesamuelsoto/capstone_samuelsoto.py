@@ -50,6 +50,8 @@ df = df[df["ticket_price"] >= 0]
 
 # Reason: 9999 tickets is a placeholder someone typed, not a real order
 df = df[df["tickets"] != 9999]
+# Reason: an order of 0 tickets has no revenue, so it is not a real sale
+df = df[df["tickets"] > 0]
 
 # Reason: only ~2% missing, so "Unknown" keeps the rows without guessing a channel.
 df["sales_channel"] = df["sales_channel"].fillna("Unknown")
@@ -181,3 +183,10 @@ plt.show()
 # ── 8. SAVE CLEAN DATA ────────────────────────────────────────
 df.to_csv("data/clean_data.csv", index=False)
 print("\nCapstone complete. Clean data saved to data/clean_data.csv")
+
+# NOTE: After recording my video, I added df = df[df["tickets"] > 0] to remove 17 zero-ticket orders
+# (they have $0 revenue). This changed a few order-count numbers slightly: the clean dataset is
+# 4,768 rows (not 4,785 as said in the video), sports last-minute is 27.6% vs. 25.4% (a 2.2 point
+# gap, not 2.3), and a few channel mix percentages moved by 0.1 to 0.4 points. All revenue
+# numbers, including the Concert peak of $220,162 in June, are unchanged. The code and report
+# have the final numbers.
