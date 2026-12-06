@@ -175,3 +175,9 @@ plt.legend(title="Event Type")
 plt.tight_layout()
 plt.savefig("charts/BQ3_event_type_trend.png", dpi=150, bbox_inches="tight")
 plt.show()
+
+# Analysis: Ticket revenue follows each event's season. Basketball and Hockey sell only from the fall through April and drop to zero in the offseason, so comparing the first half of the year to the second half would have mistaken the season cycle for a decline. Concerts are the most seasonal event type among those that sell year-round: revenue climbs from April ($100,652) to a June peak of $220,162, stays high through September, and then falls to $43,686 by December. This means the team's marketing and staffing for concerts should be heaviest from May to September, while sports promotion should be concentrated in the season months, with the preseason (September for Hockey) as the window to start selling. A limitation is that these months reflect when tickets were purchased, not when events took place, and I couldn't check whether the data covers more than one year.
+
+# ── 8. SAVE CLEAN DATA ────────────────────────────────────────
+df.to_csv("data/clean_data.csv", index=False)
+print("\nCapstone complete. Clean data saved to data/clean_data.csv")
