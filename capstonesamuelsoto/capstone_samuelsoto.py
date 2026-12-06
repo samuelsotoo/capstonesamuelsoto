@@ -100,3 +100,38 @@ plt.legend(title="Sales Channel", bbox_to_anchor=(1.02, 1), loc="upper left")
 plt.tight_layout()
 plt.savefig("charts/BQ1_channel_by_fan_type.png", dpi=150)
 plt.show()
+
+# The channel mix is nearly the same for all three fan types (website 36-38%, mobile app 29-33% of each group's orders), so marketing doesn't need a different channel strategy for each; the biggest gap is Season Members using the mobile app more (33.4%) than Groups (29.3%).
+
+# ── 6. BUSINESS QUESTION 2: LAST-MINUTE BUYING ────────────────
+# Question: Are sports events (Hockey, Basketball) more reliant on last-minute purchases
+#           than other events?
+# Definition: last-minute = bought 3 or fewer days before the event.
+# Note: the 110 blank days_before_event values were filled with the median (9 days) in
+#       cleaning, so they count as not last-minute.
+# Chart: bar chart, because it compares one percentage across categories. Sports events are
+#        colored green so the comparison stands out.
+df["last_minute"] = df["days_before_event"] <= 3
+last_minute_share = (df.groupby("event_type")["last_minute"].mean() * 100).sort_values(ascending=False)
+print("\nLast-minute share by event type (%):")
+print(last_minute_share.round(1))
+
+# Compare the two groups directly
+sports = ["Hockey", "Basketball"]
+sports_pct = df[df["event_type"].isin(sports)]["last_minute"].mean() * 100
+other_pct = df[~df["event_type"].isin(sports)]["last_minute"].mean() * 100
+print(f"Sports events: {sports_pct:.1f}% | Other events: {other_pct:.1f}%")
+
+# Green = sports events, gray = everything else
+colors = ["#006747" if e in sports else "gray" for e in last_minute_share.index]
+
+plt.figure(figsize=(10, 5))
+bars = plt.bar(last_minute_share.index, last_minute_share.values, color=colors)
+plt.bar_label(bars, fmt="%.1f%%", fontweight="bold")   # percentage on top of each bar
+plt.title("Share of Orders Bought Within 3 Days of the Event")
+plt.xlabel("Event Type (green = sports)")
+plt.ylabel("Last-Minute Orders (%)")
+plt.ylim(0, last_minute_share.max() * 1.15)            # leave room for the labels
+plt.tight_layout()
+plt.savefig("charts/BQ2_last_minute_by_event.png", dpi=150)
+plt.show()
