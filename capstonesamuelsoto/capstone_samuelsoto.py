@@ -8,7 +8,7 @@ Business Questions:
   2. Are sports events (Hockey, Basketball) more reliant on last-minute purchases than other events?
   3. In which months does revenue peak for each event type, and by how much above that event type's average month?
 
-AI Disclosure: [What, if anything, you used AI for]
+AI Disclosure: I asked how to include percentages on the screen for my Business Question 1 chart, and how to color the sports bars green for Business Question 2. I did not ask for any other analysis or code.
 """
 
 import pandas as pd
