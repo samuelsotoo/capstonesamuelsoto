@@ -15,6 +15,10 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 
+pd.set_option("display.max_columns", None)   # show every column
+pd.set_option("display.width", 200)          # don't wrap or cut the table
+pd.set_option("display.max_rows", None)    
+
 # ── 1. LOAD ───────────────────────────────────────────────────
 DATA_FILE = "data/capstone_ticket_sales.csv"   # ← your dataset's file
 df = pd.read_csv(DATA_FILE)
@@ -70,3 +74,29 @@ print("\nDescriptive stats (clean):")
 print(df.describe())
 print("\nRevenue by event type:")
 print(df.groupby("event_type")["revenue"].sum().sort_values(ascending=False))
+
+# ── 5. BUSINESS QUESTION 1: CHANNEL MIX BY FAN TYPE ───────────
+# Question: Do Season Members, Groups, and Single Game buyers prefer different sales channels?
+# Chart: stacked bar, because each bar is one fan type split into parts that add up to 100%,
+#        so the channel mix of each group can be compared directly.
+channel_mix = pd.crosstab(df["fan_type"], df["sales_channel"], normalize="index") * 100
+print("\nSales channel mix by fan type (% of orders):")
+print(channel_mix.round(1))
+
+ax = channel_mix.plot(kind="bar", stacked=True, figsize=(10, 6))
+
+# Write each segment's percentage in the middle of that segment
+# (segments under 3% are left blank so the labels don't crowd)
+for container in ax.containers:
+    ax.bar_label(container,
+                 labels=[f"{v:.1f}%" if v >= 3 else "" for v in container.datavalues],
+                 label_type="center", fontsize=9, color="white", fontweight="bold")
+
+plt.title("Sales Channel Mix by Fan Type")
+plt.xlabel("Fan Type")
+plt.ylabel("Share of Orders (%)")
+plt.xticks(rotation=0)
+plt.legend(title="Sales Channel", bbox_to_anchor=(1.02, 1), loc="upper left")
+plt.tight_layout()
+plt.savefig("charts/BQ1_channel_by_fan_type.png", dpi=150)
+plt.show()
