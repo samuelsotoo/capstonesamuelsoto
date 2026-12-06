@@ -34,25 +34,39 @@ print(df.isnull().sum())
 # Standardize column names
 df.columns = df.columns.str.lower().str.replace(" ", "_")
 
-# Reason: cannot attribute revenue without a purchase date
+df["purchase_date"] = pd.to_datetime(df["purchase_date"], errors="coerce", format="mixed")
+# Reason: cannot attribute revenue without a valid purchase date
 df = df.dropna(subset=["purchase_date"])
-df["purchase_date"] = pd.to_datetime(df["purchase_date"], errors="coerce")
 
 df["ticket_price"] = df["ticket_price"].str.replace("$", "", regex=False)
 df["ticket_price"] = df["ticket_price"].str.replace(",", "", regex=False).astype(float)
 
-# Reason: [only keep this if you find negative prices, see check 1 below]
+# Reason: [use the reason from your card for the negative prices]
 df = df[df["ticket_price"] >= 0]
 
-# Reason: [only keep this if you find a placeholder in tickets, see check 2 below]
+# Reason: 9999 tickets is a placeholder someone typed, not a real order
 df = df[df["tickets"] != 9999]
 
+# Reason: only ~2% missing, so "Unknown" keeps the rows without guessing a channel.
 df["sales_channel"] = df["sales_channel"].fillna("Unknown")
+# Reason: ~2% missing, and the median is not pulled up by the long tail (max 149).
 df["days_before_event"] = df["days_before_event"].fillna(df["days_before_event"].median())
 
 for col in ["event_type", "seat_section", "sales_channel", "fan_type"]:
     df[col] = df[col].str.strip().str.title()
-# add .replace({...}) fixes here once value_counts shows the misspellings
+df["event_type"] = df["event_type"].replace({"Concrt": "Concert", "Family  Show": "Family Show"})
 
 df = df.drop_duplicates()
 print("Clean shape:", df.shape)
+
+# ── 3. DERIVED COLUMNS ────────────────────────────────────────
+df["revenue"] = df["ticket_price"] * df["tickets"]  # ticket_price is per ticket (average ranges from $52 in Upper Bowl to $438 in Suite), so revenue = ticket_price * tickets.
+df["month"] = df["purchase_date"].dt.month
+df["quarter"] = df["purchase_date"].dt.quarter
+
+
+# ── 4. DESCRIPTIVE SUMMARY ───────────────────────────────────
+print("\nDescriptive stats (clean):")
+print(df.describe())
+print("\nRevenue by event type:")
+print(df.groupby("event_type")["revenue"].sum().sort_values(ascending=False))
