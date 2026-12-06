@@ -4,9 +4,9 @@ Author: Samuel Soto
 Date:   12/6/2026 
 
 Business Questions:
-  1. [Your question 1]
-  2. [Your question 2]
-  3. [Your question 3]
+  1. Do Season Members, Groups, and Single Game buyers prefer different sales channels?
+  2. Are sports events (Hockey, Basketball) more reliant on last-minute purchases than other events?
+  3. In which months does revenue peak for each event type, and by how much above that event type's average month?
 
 AI Disclosure: [What, if anything, you used AI for]
 """
