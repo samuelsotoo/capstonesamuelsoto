@@ -98,7 +98,7 @@ plt.ylabel("Share of Orders (%)")
 plt.xticks(rotation=0)
 plt.legend(title="Sales Channel", bbox_to_anchor=(1.02, 1), loc="upper left")
 plt.tight_layout()
-plt.savefig("charts/BQ1_channel_by_fan_type.png", dpi=150)
+plt.savefig("charts/BQ1_channel_by_fan_type.png", dpi=150, bbox_inches="tight")
 plt.show()
 
 # The channel mix is nearly the same for all three fan types (website 36-38%, mobile app 29-33% of each group's orders), so marketing doesn't need a different channel strategy for each; the biggest gap is Season Members using the mobile app more (33.4%) than Groups (29.3%).
@@ -133,5 +133,45 @@ plt.xlabel("Event Type (green = sports)")
 plt.ylabel("Last-Minute Orders (%)")
 plt.ylim(0, last_minute_share.max() * 1.15)            # leave room for the labels
 plt.tight_layout()
-plt.savefig("charts/BQ2_last_minute_by_event.png", dpi=150)
+plt.savefig("charts/BQ2_last_minute_by_event.png", dpi=150, bbox_inches="tight")
+plt.show()
+
+# Analysis: Sports events had slightly more last-minute orders (27.7%) than other events (25.4%), but the 2.3 point gap is small and Concerts (26.3%) fall in between, so event type barely changes how late fans buy. About three out of four orders for every event type come before the final 3 days, so one timing strategy works for all of them.
+
+# ── 7. BUSINESS QUESTION 3: SEASONAL PATTERN BY EVENT TYPE ────
+# Question: In which months does revenue peak for each event type, and by how much
+#           above that event type's average month?
+# Note: Months come from purchase_date, so this shows when fans buy tickets.
+#       Sports run on a season that crosses the calendar year, so a first-half vs.
+#       second-half comparison would mislead; peak months show the pattern directly.
+# Chart: line chart with markers, because it shows each event type's pattern across months.
+
+print("Years in data:", df["purchase_date"].dt.year.nunique()) 
+
+monthly = df.groupby(["month", "event_type"])["revenue"].sum().unstack().reindex(range(1, 13))
+print("\nMonthly revenue by event type:")
+print(monthly.round(0))
+
+# Note: .mean() skips NaN, so Basketball and Hockey are compared to their average in-season
+# month; the other three event types use a full 12-month average.
+avg_month = monthly.mean()
+summary = pd.DataFrame({
+    "peak_month": monthly.idxmax(),
+    "peak_revenue": monthly.max().round(0),
+    "pct_above_avg": ((monthly.max() - avg_month) / avg_month * 100).round(1)
+})
+print("\nPeak month for each event type:")
+print(summary)
+
+plt.figure(figsize=(10, 5))
+for event in monthly.columns:
+    plt.plot(monthly.index, monthly[event], marker="o", label=event)
+plt.xticks(range(1, 13), ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
+                          "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"])
+plt.title("Monthly Revenue by Event Type")
+plt.xlabel("Month Purchased")
+plt.ylabel("Revenue ($)")
+plt.legend(title="Event Type")
+plt.tight_layout()
+plt.savefig("charts/BQ3_event_type_trend.png", dpi=150, bbox_inches="tight")
 plt.show()
